@@ -1,0 +1,13 @@
+{
+  "headline": "منوی فارسی من",
+  "menu": [
+    {
+      "label": "فیلم و سریال",
+      "icon": "movie",
+      "data": {
+        "type": "list",
+        "items": []
+      }
+    }
+  ]
+}
