@@ -1,11 +1,144 @@
+
 {
-  "headline": "منوی فارسی من",
+  "headline": "منوی فارسی رسانه",
   "menu": [
     {
-      "label": "فیلم و سریال",
       "icon": "movie",
+      "label": "فیلم ایرانی",
       "data": {
-        "type": "list",
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass"
+        },
+        "items": []
+      }
+    },
+    {
+      "icon": "movie",
+      "label": "فیلم خارجی",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass"
+        },
+        "items": []
+      }
+    },
+    {
+      "icon": "tv",
+      "label": "سریال ایرانی و خارجی",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:tv",
+          "color": "msx-glass"
+        },
+        "items": []
+      }
+    },
+    {
+      "icon": "play",
+      "label": "فوتبال زنده",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:play",
+          "color": "msx-glass"
+        },
+        "items": []
+      }
+    },
+    {
+      "icon": "trophy",
+      "label": "سایر مسابقات ورزشی",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:trophy",
+          "color": "msx-glass"
+        },
+        "items": []
+      }
+    },
+    {
+      "icon": "tv",
+      "label": "تلوبیون",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:tv",
+          "color": "msx-glass"
+        },
+        "items": []
+      }
+    },
+    {
+      "icon": "play",
+      "label": "آپارات اسپرت",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:play",
+          "color": "msx-glass"
+        },
+        "items": []
+      }
+    },
+    {
+      "icon": "film",
+      "label": "مووی جوان",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass"
+        },
+        "items": []
+      }
+    },
+    {
+      "icon": "clapperboard",
+      "label": "فیلمجو",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass"
+        },
+        "items": []
+      }
+    },
+    {
+      "icon": "monitor-play",
+      "label": "گپ فیلم",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass"
+        },
         "items": []
       }
     }
