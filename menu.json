@@ -13,7 +13,20 @@
           "icon": "msx-white-soft:movie",
           "color": "msx-glass"
         },
-        "items": []
+        "items": [
+          {
+            "title": "گپ فیلم",
+            "action": "link:https://gapfilm.ir"
+          },
+          {
+            "title": "مووی جوان",
+            "action": "link:https://mjwebos.com"
+          },
+          {
+            "title": "تلوبیون",
+            "action": "link:https://telewebion.com"
+          }
+        ]
       }
     },
     {
@@ -27,7 +40,16 @@
           "icon": "msx-white-soft:movie",
           "color": "msx-glass"
         },
-        "items": []
+        "items": [
+          {
+            "title": "گپ فیلم",
+            "action": "link:https://gapfilm.ir"
+          },
+          {
+            "title": "مووی جوان",
+            "action": "link:https://mjwebos.com"
+          }
+        ]
       }
     },
     {
@@ -41,7 +63,20 @@
           "icon": "msx-white-soft:tv",
           "color": "msx-glass"
         },
-        "items": []
+        "items": [
+          {
+            "title": "گپ فیلم",
+            "action": "link:https://gapfilm.ir"
+          },
+          {
+            "title": "مووی جوان",
+            "action": "link:https://mjwebos.com"
+          },
+          {
+            "title": "تلوبیون",
+            "action": "link:https://telewebion.com"
+          }
+        ]
       }
     },
     {
@@ -55,7 +90,16 @@
           "icon": "msx-white-soft:play",
           "color": "msx-glass"
         },
-        "items": []
+        "items": [
+          {
+            "title": "پخش زنده ورزش تلوبیون",
+            "action": "link:https://telewebion.com/live/twsport"
+          },
+          {
+            "title": "آپارات",
+            "action": "link:https://www.aparat.com"
+          }
+        ]
       }
     },
     {
@@ -69,7 +113,16 @@
           "icon": "msx-white-soft:trophy",
           "color": "msx-glass"
         },
-        "items": []
+        "items": [
+          {
+            "title": "تلوبیون ورزش",
+            "action": "link:https://telewebion.com/live/twsport"
+          },
+          {
+            "title": "آپارات",
+            "action": "link:https://www.aparat.com"
+          }
+        ]
       }
     },
     {
@@ -83,7 +136,16 @@
           "icon": "msx-white-soft:tv",
           "color": "msx-glass"
         },
-        "items": []
+        "items": [
+          {
+            "title": "ورود به تلوبیون",
+            "action": "link:https://telewebion.com"
+          },
+          {
+            "title": "پخش زنده ورزش",
+            "action": "link:https://telewebion.com/live/twsport"
+          }
+        ]
       }
     },
     {
@@ -97,7 +159,12 @@
           "icon": "msx-white-soft:play",
           "color": "msx-glass"
         },
-        "items": []
+        "items": [
+          {
+            "title": "ورود به آپارات",
+            "action": "link:https://www.aparat.com"
+          }
+        ]
       }
     },
     {
@@ -111,7 +178,12 @@
           "icon": "msx-white-soft:movie",
           "color": "msx-glass"
         },
-        "items": []
+        "items": [
+          {
+            "title": "ورود به مووی جوان",
+            "action": "link:https://mjwebos.com"
+          }
+        ]
       }
     },
     {
@@ -139,8 +211,14 @@
           "icon": "msx-white-soft:movie",
           "color": "msx-glass"
         },
-        "items": []
+        "items": [
+          {
+            "title": "ورود به گپ فیلم",
+            "action": "link:https://gapfilm.ir"
+          }
+        ]
       }
     }
   ]
 }
+
