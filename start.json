@@ -1,5 +1,6 @@
+
 {
-  "name": "Persian Media",
+  "name": "منوی فارسی رسانه",
   "version": "1.0.0",
-  "parameter": "menu:https://mrloghmanniku-del.github.io/msx-menu/menu.json"
+  "parameter": "menu:https://mrloghmanniku-del.github.io/menu.json"
 }
