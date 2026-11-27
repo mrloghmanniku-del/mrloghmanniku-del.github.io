@@ -1,1 +1,100 @@
 
+{
+  "headline": "منوی فارسی رسانه",
+  "menu": [
+    {
+      "label": "فیلم ایرانی",
+      "data": {
+        "type": "pages",
+        "items": [
+          {"title": "گپ فیلم", "action": "link:https://gapfilm.ir"},
+          {"title": "مووی جوان", "action": "link:https://mjwebos.com"}
+        ]
+      }
+    },
+    {
+      "label": "فیلم خارجی",
+      "data": {
+        "type": "pages",
+        "items": [
+          {"title": "مووی جوان", "action": "link:https://mjwebos.com"},
+          {"title": "گپ فیلم", "action": "link:https://gapfilm.ir"}
+        ]
+      }
+    },
+    {
+      "label": "سریال ایرانی و خارجی",
+      "data": {
+        "type": "pages",
+        "items": [
+          {"title": "مووی جوان", "action": "link:https://mjwebos.com"},
+          {"title": "گپ فیلم", "action": "link:https://gapfilm.ir"}
+        ]
+      }
+    },
+    {
+      "label": "فوتبال زنده",
+      "data": {
+        "type": "pages",
+        "items": [
+          {"title": "تلوبیون ورزش", "action": "link:https://telewebion.com/live/twsport"},
+          {"title": "آپارات", "action": "link:https://www.aparat.com"}
+        ]
+      }
+    },
+    {
+      "label": "سایر مسابقات ورزشی",
+      "data": {
+        "type": "pages",
+        "items": [
+          {"title": "تلوبیون", "action": "link:https://telewebion.com"},
+          {"title": "آپارات", "action": "link:https://www.aparat.com"}
+        ]
+      }
+    },
+    {
+      "label": "تلوبیون",
+      "data": {
+        "type": "pages",
+        "items": [
+          {"title": "ورود به تلوبیون", "action": "link:https://telewebion.com"}
+        ]
+      }
+    },
+    {
+      "label": "آپارات اسپرت",
+      "data": {
+        "type": "pages",
+        "items": [
+          {"title": "ورود به آپارات", "action": "link:https://www.aparat.com"}
+        ]
+      }
+    },
+    {
+      "label": "مووی جوان",
+      "data": {
+        "type": "pages",
+        "items": [
+          {"title": "ورود به مووی جوان", "action": "link:https://mjwebos.com"}
+        ]
+      }
+    },
+    {
+      "label": "فیلمجو",
+      "data": {
+        "type": "pages",
+        "items": []
+      }
+    },
+    {
+      "label": "گپ فیلم",
+      "data": {
+        "type": "pages",
+        "items": [
+          {"title": "ورود به گپ فیلم", "action": "link:https://gapfilm.ir"}
+        ]
+      }
+    }
+  ]
+}
+
